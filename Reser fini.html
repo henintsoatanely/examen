@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+ <html lang="fr">
+   <head>
+     <meta charset="UTF-8">
+     <title>Réservation en ligne</title>
+     <link rel="sheetstyle" href="style.css">
+     <style>
+       body{
+         font-family: Times New Roman;
+         font-size: 20px;
+         background-image: URL("sary4.jpg");
+         
+       }
+       h1{
+         color:#dfd0d0;
+         text-align: center;
+       }
+       button{
+         width: 100px;
+         height: 40px;
+         background-color: #a5d5d8;
+         color:#fff;
+         border-radius:10px;
+         box-shadow: 2px 2px 3px;
+       }
+       textarea{
+         border-radius:10px;
+         width: 250px;
+         height: 60px;
+       }
+       
+     </style>
+   </head>
+   <body>
+     <h1><strong>Réservation</strong></h1>
+       <p>Bonjour chers clients ! Vous pouvez faire votre réservation ici</p>
+     
+     <label for="email">Email</label><br>
+      <input type="email" id="email" required pattern="^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$ "placeholder="Votre adrèsse email ici"><br><br>
+   
+    <label for="name">Nom</label><br>
+     <input type="text" id="name" pattern="([a-z])" placeholder="Votre nom ici"><br><br>
+  
+    <label for="number">Contact</label><br>
+     <input type="tel" id="tel" pattern="([0-9])"placeholder="Votre contact"><br><br>
+    <label for="date">Date de réservation:</label><br>
+      <input type="date" id="date"><br>
+
+    <label for="heure">Heure :</label>
+      <input type="time" id="heure"  required><br><br>
+
+    <label for="personnes">Nombre de personnes :</label><br>
+        <input type="number" id="personnes" name="personnes" min="1"  required><br><br>
+      
+       
+    <button type="submit"><strong>Réserver</strong></button><br><br>
+    
+    
+     <label for="text">Message</label><br>
+      <textarea type="text" id="texto" pattern="([a-z])" placeholder="écrire un message"></textarea><br><br>
+   <button type="submit"><strong>Envoyer</strong></button><br><br>
+      
+</body>
+</html>
